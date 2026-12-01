@@ -2,7 +2,7 @@
 # Python standard library and supports Python 3.9 and newer;
 # see athetize/scripts/requirements.txt for its optional runtime extras.
 pre-commit>=4.7.0
-pytest>=8.0
+pytest>=9.2.0
 pytest-cov>=7.1.0
 lxml>=4.9
 defusedxml>=0.7.1
